@@ -291,8 +291,8 @@ To run the code, place the data files in `INPUT/` as shown in Section 2 (includi
 
 If you use this code, please cite the paper:
 
-> Bose I, et al. [Paper title to be added]. [Pre-print server / journal], 2026. doi: [to be added]
+> Bose I, Miller JD, Greenwood EE, Masselot P, Gallandat K, Johnston R, Kadiyala S, Frongillo EA, Young SL. Estimating the prevalence of water insecurity experiences across 194 countries. Research Square [Preprint, Version 1], 17 November 2026. doi: 10.21203/rs.3.rs-11669560/v1
 
-The citation details will be updated when the pre-print is available. GitHub's "Cite this repository" button uses `CITATION.cff`.
+GitHub's "Cite this repository" button uses `CITATION.cff`.
 
 The code is shared for transparency and reproducibility of the published results. For other uses, please contact the author (indira.bose@lshtm.ac.uk).
