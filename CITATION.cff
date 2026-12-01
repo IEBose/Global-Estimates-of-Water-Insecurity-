@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this code, please cite the paper below (details will be updated when the pre-print is available)."
+message: "If you use this code, please cite the paper below."
 title: "Global estimates of water insecurity: R analysis pipeline"
 type: software
 authors:
@@ -9,9 +9,39 @@ authors:
     email: indira.bose@lshtm.ac.uk
 preferred-citation:
   type: article
-  title: "[Paper title to be added]"
+  title: "Estimating the prevalence of water insecurity experiences across 194 countries"
   authors:
     - family-names: Bose
       given-names: Indira
+      affiliation: "London School of Hygiene & Tropical Medicine"
+    - family-names: Miller
+      given-names: Joshua D.
+      affiliation: "University at Buffalo, State University of New York"
+    - family-names: Greenwood
+      given-names: Esther E.
+      affiliation: "Swiss Federal Institute of Aquatic Science and Technology"
+    - family-names: Masselot
+      given-names: Pierre
+      affiliation: "London School of Hygiene & Tropical Medicine"
+    - family-names: Gallandat
+      given-names: Karin
+      affiliation: "Swiss Federal Institute of Aquatic Science and Technology"
+    - family-names: Johnston
+      given-names: Richard
+      affiliation: "World Health Organization"
+    - family-names: Kadiyala
+      given-names: Suneetha
+      affiliation: "London School of Hygiene & Tropical Medicine"
+    - family-names: Frongillo
+      given-names: Edward A.
+      affiliation: "University of South Carolina"
+    - family-names: Young
+      given-names: Sera L.
+      affiliation: "Northwestern University"
+  status: preprint
+  journal: "Research Square"
+  version: "1"
+  date-published: 2026-11-17
   year: 2026
-  notes: "Pre-print / journal and DOI to be added"
+  doi: 10.21203/rs.3.rs-11669560/v1
+  url: "https://doi.org/10.21203/rs.3.rs-11669560/v1"
