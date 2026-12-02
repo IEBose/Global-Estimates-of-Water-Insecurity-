@@ -2,7 +2,7 @@
 
 R code for the country, regional and global estimates of **moderate-to-high water insecurity** (IWISE score ≥ 12) among people aged 15 and over in **194 countries**: the 193 UN Member States and the State of Palestine.
 
-> **Data.** The survey microdata (IWISE / Gallup World Poll) are not distributed with this code; see [Data availability](#8-data-availability). Do not commit `INPUT/` or `OUTPUT/` to any repository.
+> **Data.** The survey microdata (IWISE / Gallup World Poll) are not distributed with this code; see [Data availability](#8-data-availability). Do not commit `INPUT/` or `OUTPUT/` to any repository. To check that the code runs, use the simulated demo data in data/demo/ (see Section 3).
 
 ---
 
@@ -83,6 +83,8 @@ The scripts themselves (this folder) can live anywhere. Set `scripts_dir` in `00
    - It runs A1 → A4 → A5 → B1–B11 (with B2b, and B2c after B11) → C1–C5. Each script runs in a fresh environment.
    - Set `run_A0 <- TRUE` to include A0, or `run_optional <- TRUE` to add A2/A3.
 5. **Or run scripts one at a time.** Every script starts with `source("00_setup.R")` and reads its inputs from `OUTPUT/`. Any script can be re-run on its own once the scripts it depends on (table below) have been run at least once.
+
+**Demo data.** To test the code without the survey data, use the fully simulated files in `data/demo/` (100 simulated respondents per country). Copy them into `INPUT/` of an empty demo root and remove `_demo` from their names, with the files from `data/wb_snapshots/` in `INPUT/wb_snapshots/`, set `root_dir` to that folder and run `run_all.R`. Results from demo data are meaningless and will not match the paper; see `data/demo/README.md`.
 
 Run times are appended to `OUTPUT/logs/run_times.csv`. Package versions are written to `OUTPUT/logs/sessionInfo.txt` (end of `run_all.R`) and, by every script, to `OUTPUT/logs/sessionInfo_<script>.txt`.
 
@@ -282,6 +284,7 @@ All other data are publicly available and can be downloaded directly:
 - **WHO/UNICEF JMP drinking water indicators, UN M49 regions and World Bank income classifications:** from their public websites; save them under the file names listed in Section 2 (`INPUT/external/`).
 - **UN boundaries for the maps** (UN Geospatial, BNDA simplified): downloaded automatically on first use.
 - **Natural Earth** 1:10m disputed areas and 1:50m lakes (public domain; <https://www.naturalearthdata.com>): downloaded automatically by `C5_WHO_style_maps.R`.
+- **Simulated demo data** for testing the code (no real respondents) are in `data/demo/`.
 
 To run the code, place the data files in `INPUT/` as shown in Section 2 (including the three files from `data/wb_snapshots/` in `INPUT/wb_snapshots/`) and set `root_dir` and `scripts_dir` in `00_setup.R`. The `.gitignore` prevents data and outputs from being committed (apart from the public snapshot in `data/wb_snapshots/`).
 
