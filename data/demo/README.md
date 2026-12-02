@@ -14,6 +14,7 @@ The Gallup World Poll / IWISE microdata used in the paper cannot be shared. Thes
 1. Create an empty folder outside the repository (the demo root), with `INPUT/` and `INPUT/wb_snapshots/` inside it.
 2. Copy the two `.dta` files into `INPUT/` and **remove `_demo` from their names** (`IWISE_working_dataset_20260922.dta`, `Gallup_World_Poll_Mar26_noWISE.dta`), the names `00_setup.R` expects. Copy the files in `data/wb_snapshots/` into `INPUT/wb_snapshots/`.
 3. In `00_setup.R`, set `root_dir` to the demo root and `scripts_dir` to the scripts folder.
-4. Run `source("run_all.R")`. Outputs are written to `<demo root>/OUTPUT/`.
+4. Run `source("run_all.R")`. Outputs are written to `<demo root>/OUTPUT/`. The main pipeline takes about 12 minutes on a Windows 11 (x64) laptop with 32 GB RAM (A0, A2, A3 and A4b not included).
 
 Some A1 messages compare counts with the paper (e.g. "methods: 426" rows with missing outcome); with demo data they show different numbers. These are messages, not errors. The 76/85/33 country counts and the hold-out countries are the same as in the paper.
+
